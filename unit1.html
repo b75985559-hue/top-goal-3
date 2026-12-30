@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مغامرة محمية الحيوانات</title>
+<meta name="claude:search" content="An interactive English lesson in Arabic and English: present simple passive review, animal vocabulary flashcards, where clauses practice and online team games. Bright, colorful classroom page.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e8f8ff;--card:#fff;--ink:#24204f;--a:#6c3df4;--p:#ff4f8b;--y:#ffd23f;--g:#12b886;--b:#1c9cf0;--r:#f03e3e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#17143a;--card:#262260;--ink:#f5f3ff;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#17143a;--card:#262260;--ink:#f5f3ff;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.6 'Baloo Bhaijaan 2',system-ui,sans-serif}
+main{max-width:820px;margin:auto;padding:16px}
+h1{margin:0;background:var(--a);color:#fff;padding:16px;border-radius:24px;text-align:center;border-bottom:8px solid var(--y)}
+nav,.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}
+button{font:800 17px 'Baloo Bhaijaan 2',system-ui;border:0;border-radius:14px;padding:9px 16px;background:var(--b);color:#fff;cursor:pointer}
+button:focus-visible{outline:4px solid var(--y)}
+nav button.on{background:var(--p);outline:3px solid var(--y)}
+.box{background:var(--card);border:3px solid var(--a);border-radius:20px;padding:16px;margin:12px 0}
+.en{direction:ltr;text-align:center;unicode-bidi:isolate}
+.big{font-size:24px;font-weight:800}
+.opt{background:var(--card);color:var(--ink);border:3px solid var(--b);min-width:110px}
+.ok{background:var(--g)!important;color:#fff;border-color:var(--g)}
+.no{background:var(--r)!important;color:#fff;border-color:var(--r)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(135px,1fr));gap:10px;direction:ltr}
+.tile{min-height:110px;font-size:20px;background:var(--a)}
+.tile.f{background:var(--y);color:#24204f}
+.tile span{display:block;font-size:40px}
+.team{background:var(--p)}.team+.team{background:var(--g)}
+</style>
+</head>
+<body><a class="home" href="index.html">🏠 كل الوحدات</a>
+<main>
+<h1>🦅 مغامرة محمية الحيوانات 🐙</h1>
+<div class="row"><button class="team" data-t="0">🌸 الفريق الوردي: <b>0</b></button><button class="team" data-t="1">🍀 الفريق الأخضر: <b>0</b></button></div>
+<nav></nav>
+<section id="s"></section>
+</main>
+<script>
+const $=s=>document.querySelector(s),mix=a=>[...a].sort(()=>Math.random()-.5);
+function el(t,c,h,f){const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;if(f)e.onclick=f;return e}
+const S=()=>$('#s'),add=(...e)=>S().append(...e);
+document.querySelectorAll('.team').forEach(b=>b.onclick=()=>b.querySelector('b').textContent++);
+
+/* question|correct|wrong|wrong|hint */
+const passive=`Milk ___ from cows.|comes|is come|are come|انتبهي! جملة معلوم: الحليب يأتي، وفعل come ما له مفعول
+Insects ___ by beetles.|are eaten|is eaten|eat|insects جمع ← are
+The nest ___ by the eagle.|is built|are built|builds|the nest مفرد ← is
+Camels ___ in the desert.|are found|is found|found|جمع ← are + p.p.
+English ___ in many countries.|is spoken|is speak|are spoken|p.p. من speak هو spoken
+Eggs ___ by birds.|are laid|are lay|is laid|p.p. من lay هو laid
+Wild animals ___ in houses. (نفي)|aren't seen|don't seen|isn't seen|النفي: am/is/are + not + p.p.
+The swan ___ in cold places. (نفي)|isn't found|aren't found|doesn't found|مفرد ← isn't
+___ dinosaur bones found on the Moon?|Are|Is|Do|السؤال: نبدأ بـ Are / Is
+___ the octopus seen under the water?|Is|Are|Does|مفرد ← Is
+I ___ by my teacher.|am helped|is helped|are helped|I ← am
+Choose the passive sentence:|Fish are eaten by swans.|Swans eat fish.|Swans are eating fish.|المجهول: be + p.p.
+Passive of: "People protect animals."|Animals are protected by people.|Animals protect people.|Animals is protected by people.|المفعول يصير في البداية
+Passive of: "The girl feeds the cat."|The cat is fed by the girl.|The cat is feed by the girl.|The girl is fed by the cat.|p.p. من feed هو fed
+Passive of: "We don't use this room."|This room isn't used.|This room aren't used.|This room doesn't used.|مفرد + نفي ← isn't`;
+
+/* emoji|word|arabic|sentence */
+const words=`🏞️|conservation center|محمية / مركز حماية|We visit the conservation center.
+🤲|look after|يعتني بـ|They look after animals.
+🛡️|protect|يحمي|We protect wild animals.
+🦎|creature|مخلوق|The sea has strange creatures.
+⚠️|in danger|في خطر|Some animals are in danger.
+🦅|eagle|نسر|The eagle can fly high.
+🪺|nest|عش|The bird is in its nest.
+🥚|lay eggs|يضع البيض|Swans lay eggs.
+🧸|fur|فرو|The cat has soft fur.
+🐙|octopus|أخطبوط|An octopus has eight arms.
+💧|pond|بركة|The fish are in the pond.
+🦢|swan|بجعة|The swan is white.
+🪽|wing|جناح|The bird hurt its wing.
+🐪|camel|جمل|The camel walks on sand.
+🏜️|desert|صحراء|The desert is very hot.
+🗺️|journey|رحلة|Camels go on long journeys.`.split('\n').map(r=>r.split('|'));
+
+const fill=`We ___ our pets. We give them food.|look after|lay|hurt
+The bird builds a ___ for its eggs.|nest|pond|fur
+An ___ lives under the water.|octopus|eagle|camel
+The ___ is hot and sandy.|desert|pond|nest
+The swan swims in the ___.|pond|desert|fur
+A rabbit has soft ___.|fur|wings|eggs
+The eagle has two big ___.|wings|ponds|journeys
+Riyadh to Abha is a long ___.|journey|creature|nest
+Tigers are ___. We must help them.|in danger|in the nest|in the pond
+Turtles ___ eggs in the sand.|lay|look|protect`;
+
+const where=`The desert is ___ camels live.|where|who|what|where نستخدمها للمكان
+The ocean ___ where dolphins swim.|is|are|am|مكان واحد ← is
+Forests ___ where bears live.|are|is|am|أماكن جمع ← are
+The nest is where birds ___ eggs.|lay|lays|laying|birds جمع
+The pond is where the swan ___.|swims|swim|swimming|the swan مفرد
+___ is where eagles fly.|The sky|The nests|Mountains|is تحتاج مكان مفرد
+___ are where monkeys play.|The trees|The tree|The jungle|are تحتاج جمع
+___ those the trees where monkeys play?|Are|Is|Do|سؤال + جمع ← Are
+___ this the lake where fish live?|Is|Are|Does|this مفرد ← Is
+Look at that nest. ___ where the eggs are.|That's|Those|There are|that بدل اسم المكان
+Choose the correct question:|Is that where camels sleep?|That is where camels sleep?|Is where that camels sleep?|ننقل is إلى أول السؤال
+Choose the correct sentence:|The city is where people work.|The city where is people work.|The city is people where work.|المكان + is + where + فاعل + فعل
+The mountains are ___ goats climb.|where|when|which|مكان ← where
+This ___ where the octopus hides.|is|are|be|this ← is
+The hospital is where doctors ___.|work|works|is work|doctors جمع
+A library is where we ___.|read books|swim|lay eggs|المكتبة للقراءة
+___ is where students learn.|A school|A nest|A desert|فكري بالمعنى
+Are these the ponds where swans ___?|live|lives|living|swans جمع
+The farm is where the cow ___ grass.|eats|eat|eating|the cow مفرد
+Mecca and Madinah ___ where many Muslims visit.|are|is|am|مكانين ← are`;
+
+const order=['The jungle is where tigers hunt.','The trees are where the monkeys play.','The ocean is where dolphins are found.','The forest is where bears live.','The conservation center is where animals are protected.','The desert is where camels walk.','Is that where the eagle sleeps?','Are those the ponds where swans swim?','The sky is where butterflies fly.','The nest is where birds lay eggs.'];
+
+function quiz(data){
+ const list=mix(data.split('\n'));let i=0,score=0;const d=el('div','box');add(d);
+ (function show(){
+  if(i>=list.length){d.innerHTML=`<p class="big" style="text-align:center">🎉 نتيجتك ${score} من ${list.length}</p>`;d.append(el('div','row'));d.lastChild.append(el('button','','إعادة',()=>{i=score=0;list.sort(()=>Math.random()-.5);show()}));return}
+  const [q,c,w,x,h]=list[i].split('|');d.innerHTML=`<div>سؤال ${i+1} من ${list.length}</div><p class="en big" dir="ltr">${q}</p>`;
+  const r=el('div','row en'),m=el('div');let done;
+  mix([c,w,x]).forEach((o,k)=>r.append(el('button','opt','ABC'[k]+') '+o,function(){if(done)return;done=1;const good=o===c;if(good)score++;this.classList.add(good?'ok':'no');[...r.children].forEach(b=>b.textContent.slice(3)===c&&b.classList.add('ok'));m.innerHTML=`<p>${good?'✅ ممتاز!':'❌ حاولي مرة ثانية في السؤال الجاي'} ${h?'💡 '+h:''}</p>`;m.append(el('button','','التالي',()=>{i++;show()}))})));
+  d.append(r,m)})()}
+
+function cards(){
+ add(el('p','','اضغطي على البطاقة عشان تقلبينها، وقولي الكلمة بصوت عالي 🔊'));
+ const g=el('div','grid');words.forEach(([e,w,a,s])=>{let f=0;g.append(el('button','tile',`<span>${e}</span>${w}`,function(){f=!f;this.classList.toggle('f',!!f);this.innerHTML=f?`<b dir="rtl">${a}</b><br><small>${s}</small>`:`<span>${e}</span>${w}`}))});add(g)}
+
+function match(){
+ add(el('p','','🧠 لعبة الذاكرة: طابقي الكلمة الإنجليزية مع معناها'));
+ const g=el('div','grid');let first,lock;
+ mix(mix(words).slice(0,8).flatMap(([e,w,a],k)=>[[k,w],[k,e+' '+a]])).forEach(([k,t])=>{const b=el('button','tile','❓',()=>{if(lock||b===first||b.disabled)return;b.textContent=t;b.classList.add('f');if(!first){first=b;b.k=k;return}const p=first;first=null;if(p.k===k){[p,b].forEach(x=>{x.disabled=1;x.classList.add('ok')})}else{lock=1;setTimeout(()=>{[p,b].forEach(x=>{x.textContent='❓';x.classList.remove('f')});lock=0},1100)}});g.append(b)});add(g)}
+
+function builder(list,letters){
+ const items=mix(list);let i=0;const d=el('div','box');add(d);
+ (function show(){
+  const it=items[i%items.length],ans=letters?it[1]:it,sep=letters?'':' ';let got=[];
+  d.innerHTML=`<p style="text-align:center">${letters?'رتبي الحروف: '+it[0]+' '+it[2]:'رتبي الكلمات وكوني جملة'}</p>`;
+  const out=el('p','en big','…'),r=el('div','row en'),m=el('div','row');
+  const parts=letters?ans.replace(/ /g,'␣').split(''):ans.split(' ');
+  mix(parts).forEach(p=>r.append(el('button','opt',p,function(){this.hidden=true;got.push(p==='␣'?' ':p);out.textContent=got.join(sep);if(got.length===parts.length){const good=out.textContent===ans;out.className='en big '+(good?'ok':'no')}})));
+  m.append(el('button','','مسح',show),el('button','','إظهار الحل',()=>{out.textContent=ans;out.className='en big ok'}),el('button','','التالي',()=>{i++;show()}));
+  d.append(out,r,m)})()}
+
+function explain(){add(el('div','box',`<b>📍 جمل where</b> نستخدم <b>where</b> عشان نتكلم عن مكان وإيش يصير فيه.
+<p class="en big">The desert <span style="color:var(--p)">is where</span> camels live.</p>الصحراء هي المكان اللي تعيش فيه الجمال.
+<ul><li><b>is</b> لمكان واحد، و <b>are</b> لمكانين أو أكثر.</li><li>ممكن نقول <b>That's / This is where…</b> بدل اسم المكان.</li><li>في السؤال نقدم <b>Is / Are</b> في البداية.</li></ul><p class="en"><b>Are those the trees where monkeys play?</b></p>`))}
+
+function mystery(){
+ add(el('p','','🎁 الصناديق الغامضة: كل فريق يختار رقم ويجاوب بالمايك أو الشات. صح؟ اضغطي على اسم الفريق فوق عشان تزيد نقطة.'));
+ const g=el('div','grid'),d=el('div','box','اختاروا صندوق');
+ mix([...where.split('\n').slice(0,10),...passive.split('\n').slice(1,7),...fill.split('\n').slice(0,4)]).slice(0,16).forEach((row,n)=>{const [q,c,w,x]=row.split('|'),o=mix([c,w,x]);g.append(el('button','tile','🎁 '+(n+1),function(){this.disabled=1;this.classList.add('f');d.innerHTML=`<p class="en big" dir="ltr">${q}</p><p class="en">${o.join('  /  ')}</p>`;d.append(el('button','','كشف الإجابة',function(){this.replaceWith(el('p','en big ok',c))}));d.scrollIntoView({block:'nearest'})}))});add(g,d)}
+
+function spin(){
+ const P=[['The sky','is','🦋 butterflies fly'],['The desert','is','🐪 camels walk'],['The ocean','is','🐙 octopuses live'],['Forests','are','🐻 bears live'],['Nests','are','🦅 eagles lay eggs'],['The lake','is','🐟 fish swim'],['Mountains','are','🐐 goats climb'],['The city','is','👨‍👩‍👧 people work'],['The jungle','is','🐒 monkeys play']];
+ const d=el('div','box','<p class="big" style="text-align:center">🎡</p>'),r=el('div','row');let cur;
+ r.append(el('button','','اختاري مكان',()=>{cur=P[Math.random()*P.length|0];d.innerHTML=`<p class="en big">${cur[0]}!</p><p style="text-align:center">كوني جملة: That's where …</p>`}),el('button','','مثال للإجابة',()=>{if(cur)d.innerHTML=`<p class="en big">${cur[0]} ${cur[1]} where ${cur[2]}.</p>`}));
+ add(el('p','','طالبة تقول المكان، وزميلتها تقول إيش يصير فيه.'),d,r)}
+
+const tabs={'1. مراجعة passive':()=>{add(el('div','box',`<b>المبني للمجهول</b> يهتم بالحدث، مو بمين سواه.<p class="en big">am / is / are + p.p.</p><p class="en">Beetles eat insects. → Insects are eaten by beetles.</p>`));quiz(passive)},
+'2. البطاقات':cards,'3. تمارين الكلمات':()=>{quiz(fill);builder(words.map(([e,w,a])=>[e,w,a]),true)},
+'4. قاعدة where':()=>{explain();quiz(where)},'5. رتبي الجملة':()=>builder(order),
+'🧠 الذاكرة':match,'🎁 الصناديق':mystery,'🎡 تحدثي':spin};
+Object.entries(tabs).forEach(([n,f],i)=>{const b=el('button','',n,()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));b.classList.add('on');S().innerHTML='';f()});$('nav').append(b);if(!i)b.click()});
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;800&display=swap" rel="stylesheet"><style>:root{--brand:#3d348b;--brand2:#0f7c8c;--line:#3d348b;--sun:#ffcf33;--bg:#f1f3ff!important;--card:#fff!important;--ink:#211d45!important;--ok:#c6f0d0!important;--no:#ffd4d0!important}
+@media(prefers-color-scheme:dark){:root{--line:#b9b3ff;--bg:#14122b!important;--card:#221f45!important;--ink:#f4f2ff!important;--ok:#1b5e37!important;--no:#7c2d33!important;color-scheme:dark!important}}
+body{font-family:'Baloo Bhaijaan 2',Tahoma,sans-serif!important;background:var(--bg)!important;color:var(--ink)!important}
+button,input,textarea{font-family:inherit!important}
+.home{display:block;width:fit-content;margin:10px auto;padding:6px 22px;border-radius:30px;background:var(--brand);color:#fff;text-decoration:none;font-weight:800;font-size:17px}
+</style><style>:root{--a:var(--brand);--b:var(--brand2);--p:var(--brand2);--y:var(--sun)}h1{background:var(--brand)!important}</style></body>
+</html>

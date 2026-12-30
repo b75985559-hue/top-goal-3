@@ -1,0 +1,68 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Top Goal 3 — Unit 2 Lifestyles</title>
+<meta name="claude:search" content="درس إنجليزي تفاعلي لوحدة Lifestyles من Top Goal 3: مفردات الإصابات والطعام، Zero وFirst Conditional، وa few وa little، مع تمارين كثيرة ونجوم.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eefaf8;--card:#fff;--ink:#24204a;--c:#0f766e;--ok:#c9f2cf;--no:#ffd5d0;--sun:#ffd84d;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#15132b;--card:#221f42;--ink:#f3f1ff;--c:#6ee7d8;--ok:#175c32;--no:#7a2b2b;--sun:#8a6a00;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#15132b;--card:#221f42;--ink:#f3f1ff;--c:#6ee7d8;--ok:#175c32;--no:#7a2b2b;--sun:#8a6a00}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 'Baloo Bhaijaan 2',Tahoma,sans-serif}
+main{max-width:760px;margin:auto;padding:14px}h1{margin:6px 0;color:var(--c);font-size:2rem}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+button{font:inherit;color:inherit;background:var(--card);border:2px solid var(--c);border-radius:14px;padding:4px 14px;cursor:pointer}
+button.on{background:var(--sun)}button.ok{background:var(--ok)}button.no{background:var(--no)}
+.box{background:var(--card);border-radius:20px;padding:14px;margin:12px 0}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.words .box{margin:0;text-align:center;font-size:1rem}.words b{display:block;font-size:2rem}
+.en{direction:ltr;text-align:left;unicode-bidi:isolate}
+.row{display:flex;flex-wrap:wrap;gap:8px;direction:ltr}
+#score{position:sticky;top:env(safe-area-inset-top,0);background:var(--sun);border-radius:12px;text-align:center;font-weight:800;z-index:2}
+input{font:inherit;width:100%;box-sizing:border-box;direction:ltr;margin:4px 0;background:var(--bg);color:var(--ink);border:2px dashed var(--c);border-radius:10px;padding:4px 8px}
+</style></head><body><a class="home" href="index.html">🏠 كل الوحدات</a><main>
+<h1>Lifestyles 🌟 حياة صحية</h1>
+<nav id="nav"></nav><div id="score"></div><div id="page"></div>
+</main><script>
+const L=[
+{t:'🩹 الإصابات',e:'للإصابة نقول: <span class="en">I hurt my knee.</span> ولما نسأل: <span class="en">What happened?</span> (وش صار؟)',
+w:'🦵 knee ركبة,☝️ finger إصبع اليد,💪 elbow كوع,🦶 toe إصبع القدم,✋ hand يد,🔪 knife سكين,🧼 soap صابون,🩹 bandage ضمادة,💊 medicine دواء,🏥 pharmacy صيدلية,🔥 burn يحرق,🦴 broken مكسور,🤕 hurt يؤذي,😣 sore مؤلم,⛸️ fall over يقع',
+q:['I cut bread with a ___.|knife|soap|toe','Wash your hands with ___ and water.|soap|knife|bandage','I fell over and hurt my ___.|knee|soap|medicine','You can buy medicine at the ___.|pharmacy|kitchen|park','Put a ___ on the cut.|bandage|knife|fork','I ___ my hand on the barbecue.|burned|ate|read','My arm is ___. I need a cast.|broken|hungry|happy','My cut is really ___. Ouch!|sore|funny|tasty','I ___ over on the ice.|fell|ate|cut','You have five ___ on each foot.|toes|fingers|knees','Your ___ is in the middle of your arm.|elbow|knee|toe','The doctor gave me some ___.|medicine|knife|jam','?رتّب الحروف: e-n-e-k|knee','?رتّب الحروف: p-a-o-s|soap','?رتّب الحروف: g-n-i-f-e-r|finger','=What happened to you','=I hurt my toe']},
+{t:'🔁 Zero',e:'<b>Zero Conditional</b> للحقائق والأشياء اللي تصير دايمًا.<p class="en"><b>If + present , present</b><br>If we rest well, we feel better.</p>مع he / she / it نضيف s للفعل. والنفي: don’t / doesn’t.',
+q:['If you heat ice, it ___.|melts|will melted|melt','If we ___ well, we feel better.|rest|rests|resting','If patients rest, they ___ better.|get|gets|getting','If he ___ late, he is tired.|sleeps|sleep|sleeping','If I eat too much candy, I ___ sick.|feel|feels|feeling','Plants die if they ___ get water.|don’t|doesn’t|isn’t','If she ___ exercise, she gets weak.|doesn’t|don’t|not','If we hurt ourselves, we ___ to the doctor.|go|goes|going','If you ___ vegetables, you run faster.|eat|eats|eating','If a boy watches TV before bed, he ___ sleep well.|doesn’t|don’t|isn’t','If it ___, the ground gets wet.|rains|rain|raining','=If we rest well we feel better','=If you touch fire it burns','?If he (run) every day, he is healthy.|runs','?If they (study), they learn.|study']},
+{t:'🚀 First',e:'<b>First Conditional</b> لشيء محتمل جدًا يصير في المستقبل.<p class="en"><b>If + present , will + verb</b><br>If you don’t rest, you won’t get well.</p>⚠️ لا نحط will بعد if مباشرة. و won’t = will not.',
+q:['If you study hard, you ___ your exams.|will pass|passed|passing','If you ___ to the hospital, they will give you an X-ray.|go|will go|going','If I eat another candy, ___ sick?|will I feel|I will felt|do I felt','I ___ to school if my arm is broken.|won’t go|don’t went|not go','If you fall on your elbow, you ___ it.|will break|broke|breaking','If he ___ breakfast, he will have energy.|eats|will eat|eating','If you go to sleep late, you ___ tired.|will be|are being|was','If she doesn’t rest, she ___ get well.|won’t|isn’t|doesn’t be','If it ___ tomorrow, we will stay home.|rains|will rain|rain','You will need to rest if your arm ___ broken.|is|will be|are','If we do exercise, we ___ a healthier life.|will live|lived|living','What will happen if I ___ the soup?|taste|will taste|tasting','=If you eat breakfast you will have more energy','=If you do not rest you will not get well','?If you (wash) your hands, you will be clean.|wash','?If I fall, I (hurt) my knee. (future)|will hurt','?If she studies, she (pass). (future)|will pass']},
+{t:'🍓 الأكل',e:'مفردات المطبخ.',
+w:'🥣 cereal حبوب الإفطار,🍞 bread خبز,🧂 salt ملح,🌶️ pepper فلفل,🍕 pizza بيتزا,🫙 jam مربى,🫒 olives زيتون,🥚 eggs بيض,🍓 strawberries فراولة,🥛 milk حليب,🥄 spoon ملعقة,🍴 fork شوكة,🍌 bananas موز',
+q:['I eat cereal with a ___.|spoon|soap|pepper','🍓 These are ___.|strawberries|olives|eggs','🫒 These are ___.|olives|bananas|eggs','Salt and ___ with your eggs?|pepper|jam|soap','I put ___ on my bread.|jam|fork|spoon','A cow gives us ___.|milk|salt|jam','A chicken gives us ___.|eggs|olives|bread','Monkeys love ___.|bananas|pepper|forks','🍴 This is a ___.|fork|spoon|knife','We make sandwiches with ___.|bread|milk|salt','?رتّب الحروف: k-l-i-m|milk','?رتّب الحروف: t-l-a-s|salt','?رتّب الحروف: z-a-p-i-z|pizza','=I like olives on my pizza']},
+{t:'⚖️ few / little',e:'<b>a few</b> = عدد قليل لأشياء <b>تنعدّ</b> (نقدر نقول 1، 2، 3) وتكون جمع: <span class="en">a few eggs</span><br><b>a little</b> = كمية قليلة لأشياء <b>ما تنعدّ</b>: <span class="en">a little milk</span>',
+q:['olives','eggs','bananas','strawberries','apples','spoons','forks','books','tomatoes','dates'].map(x=>'I need ___ '+x+'.|a few|a little').concat(['milk','salt','jam','cereal','water','pepper','rice','juice','sugar','honey'].map(x=>'I need ___ '+x+'.|a little|a few'),['Which one can we count?|egg|milk|salt','Which one can’t we count?|water|banana|olive','a few + ___|strawberries|jam|salt','a little + ___|honey|eggs|forks','=Add a few olives','=I bought a little milk','?I have a (little / few) bananas.|few','?Put a (little / few) salt.|little'])},
+{t:'✍️ الكلمات',e:'<b>عائلة الكلمة</b>: كلمات أصلها واحد. مثل: <span class="en">help, helped, helping, helpful</span>',
+q:['Which word is in the “help” family?|helpful|waiter|writer','Which word is in the “write” family?|writer|waited|helped','Which word is in the “wait” family?|waiter|writing|vegetation','Which word is in the “vegetable” family?|vegetarian|waiting|helper','A person who writes is a ___.|writer|writing|write','A person who serves food is a ___.|waiter|waited|wait','A person who doesn’t eat meat is a ___.|vegetarian|vegetable|vegetation','My friend is very ___.|helpful|help|helped','Yesterday I ___ my mum.|helped|helping|helpful','I am ___ for the bus.|waiting|waited|waiter','She is ___ a story now.|writing|writer|write','=When I went to Taif I tried strawberries','=I liked it because it was sweet']}];
+let cur=0,done={};
+const $=(h,c)=>{const d=document.createElement(h);if(c)d.className=c;return d};
+const mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+const norm=s=>s.trim().toLowerCase().replace(/[’']/g,"'").replace(/\.$/,'');
+function score(){const n=L.reduce((s,l)=>s+l.q.length,0),k=Object.keys(done).length;document.getElementById('score').textContent='⭐ '+k+' من '+n+(k==n?' — أنت بطل! 🏆':'')}
+function show(i){cur=i;const l=L[i],p=document.getElementById('page');p.innerHTML='';
+[...nav.children].forEach((b,j)=>b.className=j==i?'on':'');
+const e=$('div','box');e.innerHTML=l.e;p.append(e);
+if(l.w){const g=$('div','words');l.w.split(',').forEach(s=>{const a=s.split(' '),ar=a.findIndex(x=>/[\u0600-\u06ff]/.test(x)&&/[ء-ي]/.test(x)),en=a.slice(1,ar).join(' ');const b=$('div','box');b.innerHTML='<b>'+a[0]+'</b>'+en+'<br>'+a.slice(ar).join(' ');g.append(b)});p.append(g)}
+l.q.forEach((s,n)=>{const d=$('div','box'),h=$('div'),r=$('div','row'),key=i+'-'+n;
+const win=el=>{el.classList.add('ok');done[key]=1;score()};
+if(s[0]=='='){const t=s.slice(1),w=t.split(' ');h.textContent=(n+1)+'. رتّب الجملة 🧩';const out=$('p','en');let got=[];
+const reset=()=>{got=[];out.textContent='……';r.innerHTML='';mix(w).forEach(x=>{const b=$('button');b.textContent=x;b.onclick=()=>{got.push(x);b.disabled=true;b.style.opacity=.3;out.textContent=got.join(' ');if(got.length==w.length){out.className='en';if(got.join(' ')==t){win(out);out.textContent+=' ✅'}else{out.textContent+=' ❌';const a=$('button');a.textContent='🔄';a.onclick=()=>{out.className='en';reset()};r.append(a)}}};r.append(b)})};
+reset();d.append(h,out,r)}
+else if(s[0]=='?'){const [q,a]=s.slice(1).split('|');h.textContent=(n+1)+'. '+q;h.dir='auto';const f=$('input');f.placeholder='اكتب الإجابة';const b=$('button');b.textContent='تحقّق';b.onclick=()=>{f.classList.remove('ok','no');if(norm(f.value)==norm(a))win(b),b.textContent='صح ✅';else b.textContent='حاول مرة ثانية'};d.append(h,f,b)}
+else{const [q,a,...x]=s.split('|');h.className='en';h.textContent=(n+1)+'. '+q;mix([a,...x]).forEach(o=>{const b=$('button');b.textContent=o;b.onclick=()=>{if(o==a){win(b)}else b.className='no'};r.append(b)});d.append(h,r)}
+p.append(d)});
+if(i==5){const d=$('div','box');d.innerHTML='<b>📝 اكتب عن تجربتك مع الأكل</b><input placeholder="When I went to ... , I tried ..."><input placeholder="It tasted like ..."><input placeholder="I liked / didn’t like it because ..."><input placeholder="If you want to try ... , you can go to ...">';p.append(d)}
+}
+const nav=document.getElementById('nav');
+L.forEach((l,i)=>{const b=$('button');b.textContent=l.t;b.onclick=()=>show(i);nav.append(b)});
+show(0);score();
+</script><link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;800&display=swap" rel="stylesheet"><style>:root{--brand:#3d348b;--brand2:#0f7c8c;--line:#3d348b;--sun:#ffcf33;--bg:#f1f3ff!important;--card:#fff!important;--ink:#211d45!important;--ok:#c6f0d0!important;--no:#ffd4d0!important}
+@media(prefers-color-scheme:dark){:root{--line:#b9b3ff;--bg:#14122b!important;--card:#221f45!important;--ink:#f4f2ff!important;--ok:#1b5e37!important;--no:#7c2d33!important;color-scheme:dark!important}}
+body{font-family:'Baloo Bhaijaan 2',Tahoma,sans-serif!important;background:var(--bg)!important;color:var(--ink)!important}
+button,input,textarea{font-family:inherit!important}
+.home{display:block;width:fit-content;margin:10px auto;padding:6px 22px;border-radius:30px;background:var(--brand);color:#fff;text-decoration:none;font-weight:800;font-size:17px}
+</style><style>:root{--c:var(--line)!important}button.on{background:var(--sun);color:#211d45}#score{color:#211d45;background:var(--sun)}</style></body></html>
